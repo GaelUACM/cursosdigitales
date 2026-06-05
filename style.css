@@ -1,5 +1,8 @@
 img {
     width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
 }
 body {
     font-family: Arial, sans-serif;
@@ -22,8 +25,18 @@ body {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+.boton-whatsapp {
+    background-color: #0dc304;
+    color: white;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
 .boton-redireccion {
-    background-color: #007BFF;
+    background-color: #0262fd;
     color: white;
     padding: 10px 20px;
     display: inline-block;
